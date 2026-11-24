@@ -1,0 +1,32 @@
+id,ipo_name,segment,anchor_book_inr_cr,anchor_book_tag,allotment_date,allotment_date_status,unlock_50pct_30d,unlock_30d_source,unlock_remaining_50pct_90d,unlock_90d_source,issue_price_inr,listing_open_inr,status_as_of_2026_11_25
+1,Jio Platforms,Mainboard,8109.85,Confirmed,2026-10-26,Finalised,2026-11-25,Calc,2027-01-24,Calc,1119,1358,50% unlocked
+2,Paras Healthcare,Mainboard,652.5,Reported,2026-10-26,Finalised,2026-11-25,Calc,2027-01-24,Calc,693,720,50% unlocked
+3,Core4 Engineers,SME,14.36,Confirmed,2026-10-28,Scheduled,2026-11-27,Calc,2027-01-26,Calc,93,74.40,Fully locked
+4,EAAA India Alternatives,Mainboard,,Not stated,2026-10-29,Scheduled,2026-11-28,Calc,2027-01-27,Calc,1665,1675.50,Fully locked
+5,BLS Polymers,Mainboard,,Not stated,2026-10-30,Scheduled,2026-11-29,Calc,2027-01-28,Calc,150,248,Fully locked
+6,SFC Environmental Technologies,Mainboard,,Not stated,2026-10-30,Scheduled,2026-11-29,Calc,2027-01-28,Calc,330,355.10,Fully locked
+7,M.K. Sons Fine Jewels,Mainboard,,Not stated,2026-11-02,Finalised,2026-12-02,Calc,2027-01-31,Calc,162,171,Fully locked
+8,Bombay Coated and Special Steels,Mainboard,54.10,Confirmed,2026-11-03,Finalised,2026-12-03,Calc,2027-02-01,Calc,82,91,Fully locked
+9,Johnsoncab Electricals,SME,15.90,Reported,2026-11-04,Scheduled,2026-12-04,Stated,2027-02-02,Stated,200,238.50,Fully locked
+10,Crystal Crop Protection,Mainboard,135.96,Confirmed,2026-11-23,Tentative,2026-12-23,Calc,2027-02-21,Calc,259-272 (band),,Fully locked (allotment tentative)
+11,Elevate Campuses,Mainboard,945,Confirmed,2026-09-28,Finalised,2026-10-28,Stated,2026-12-27,Calc,362,356.50,50% unlocked
+12,Swastika Infra,Mainboard,48.26,Confirmed,2026-09-28,Finalised,2026-10-28,Stated,2026-12-27,Calc,185,200,50% unlocked
+13,Armee Infotech,Mainboard,39.94,Confirmed,2026-09-28,Finalised,2026-10-28,Stated,2026-12-27,Calc,375,368.85,50% unlocked
+14,Moneyview,Mainboard,327.50,Confirmed,2026-09-29,Finalised,2026-10-29,Stated,2026-12-28,Calc,34,55.61,50% unlocked
+15,A-One Steels India,Mainboard,120.90,Confirmed,2026-09-29,Finalised,2026-10-29,Calc,2026-12-28,Calc,405,462,50% unlocked
+16,Acevector (Snapdeal),Mainboard,189,Confirmed,2026-09-30,Finalised,2026-10-30,Stated,2026-12-29,Stated,32,28.32,50% unlocked
+17,Orient Cables India,Mainboard,165.60,Confirmed,2026-09-30,Finalised,2026-10-30,Stated,2026-12-29,Stated,272,450,50% unlocked
+18,Runwal Enterprises,Mainboard,148.95,Confirmed,2026-09-30,Finalised,2026-10-30,Stated,2026-12-29,Stated,305,305,50% unlocked
+19,German Green Steel and Power,Mainboard,91.17,Confirmed,2026-09-30,Finalised,2026-10-30,Stated,2026-12-29,Stated,139,142,50% unlocked
+20,SRIT India,Mainboard,65.52,Confirmed,2026-10-01,Finalised,2026-10-31,Stated,2026-12-30,Stated,130,148,50% unlocked
+21,Shah Investors Home,Mainboard,27.05,Confirmed,2026-10-01,Finalised,2026-10-31,Stated,2026-12-30,Stated,167,171,50% unlocked
+22,Shree TNB Polymers,SME,9.04,Confirmed,2026-10-06,Finalised,2026-11-05,Stated,2027-01-04,Stated,53,60,50% unlocked
+23,HD Fire Protect,Mainboard,213.11,Confirmed,2026-10-16,Scheduled,2026-11-15,Calc,2027-01-14,Calc,271,335,50% unlocked
+24,Vaibhav Vyapaar,SME,11.88,Confirmed,2026-10-16,Scheduled,2026-11-15,Calc,2027-01-14,Calc,54,52.90,50% unlocked
+25,Fusion CX,Mainboard,315.90,Confirmed,2026-10-19,Finalised,2026-11-18,Stated,2027-01-17,Stated,289,305,50% unlocked
+26,Ravita Engineering Services,SME,33.02,Confirmed,2026-10-19,Finalised,2026-11-18,Calc,2027-01-17,Calc,112,112,50% unlocked
+27,Zetwerk,Mainboard,2251.2,Confirmed,2026-10-21,Finalised,2026-11-20,Calc,2027-01-19,Calc,151,159.25,50% unlocked
+28,Bonfiglioli Transmissions,Mainboard,759.26,Confirmed,2026-10-21,Finalised,2026-11-20,Calc,2027-01-19,Calc,586,586,50% unlocked
+29,Tonbo Imaging India,Mainboard,255.4,Confirmed,2026-10-21,Finalised,2026-11-20,Calc,2027-01-19,Calc,700,1160,50% unlocked
+30,Sahajanand Medical Technologies,Mainboard,140.06,Confirmed,2026-10-21,Finalised,2026-11-20,Calc,2027-01-19,Calc,344,371.15,50% unlocked
+31,Shellz India,SME,16.20,Confirmed,2026-10-21,Finalised,2026-11-20,Stated,2027-01-19,Stated,179,179,50% unlocked
