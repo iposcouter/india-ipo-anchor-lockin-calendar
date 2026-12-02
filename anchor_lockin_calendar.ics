@@ -1,502 +1,601 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//IPO Scouter//Anchor Lock-in Calendar//EN
+PRODID:-//IPO Scouter//Anchor Lock-in Calendar v2026.12//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:India IPO anchor lock-in expiries (IPO Scouter)
+X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:1-unlock_50pct_30d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-1-30-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
-SUMMARY:Jio Platforms anchor lock-in (30-day)
-DESCRIPTION:30-day: 50% of anchor shares unlock. Allotment 2026-10-26 (Finalised). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:Jio Platforms: anchor 30-day lock-in ends (50%)
+DESCRIPTION:IPO allotment 2026-10-26 (Finalised). Date Calc. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:1-unlock_remaining_50pct_90d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-1-90-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
-SUMMARY:Jio Platforms anchor lock-in (90-day)
-DESCRIPTION:90-day: remaining 50% of anchor shares unlock. Allotment 2026-10-26 (Finalised). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:Jio Platforms: anchor 90-day lock-in ends (remaining 50%)
+DESCRIPTION:IPO allotment 2026-10-26 (Finalised). Date Calc. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2-unlock_50pct_30d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-2-30-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
-SUMMARY:Paras Healthcare anchor lock-in (30-day)
-DESCRIPTION:30-day: 50% of anchor shares unlock. Allotment 2026-10-26 (Finalised). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:Paras Healthcare: anchor 30-day lock-in ends (50%)
+DESCRIPTION:IPO allotment 2026-10-26 (Finalised). Date Calc. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:2-unlock_remaining_50pct_90d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-2-90-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
-SUMMARY:Paras Healthcare anchor lock-in (90-day)
-DESCRIPTION:90-day: remaining 50% of anchor shares unlock. Allotment 2026-10-26 (Finalised). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:Paras Healthcare: anchor 90-day lock-in ends (remaining 50%)
+DESCRIPTION:IPO allotment 2026-10-26 (Finalised). Date Calc. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:3-unlock_50pct_30d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-3-30-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
-SUMMARY:Core4 Engineers anchor lock-in (30-day)
-DESCRIPTION:30-day: 50% of anchor shares unlock. Allotment 2026-10-28 (Scheduled). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:Core4 Engineers: anchor 30-day lock-in ends (50%)
+DESCRIPTION:IPO allotment 2026-10-28 (Scheduled). Date Calc. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:3-unlock_remaining_50pct_90d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-3-90-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
-SUMMARY:Core4 Engineers anchor lock-in (90-day)
-DESCRIPTION:90-day: remaining 50% of anchor shares unlock. Allotment 2026-10-28 (Scheduled). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:Core4 Engineers: anchor 90-day lock-in ends (remaining 50%)
+DESCRIPTION:IPO allotment 2026-10-28 (Scheduled). Date Calc. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:4-unlock_50pct_30d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-4-30-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
-SUMMARY:EAAA India Alternatives anchor lock-in (30-day)
-DESCRIPTION:30-day: 50% of anchor shares unlock. Allotment 2026-10-29 (Scheduled). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:EAAA India Alternatives: anchor 30-day lock-in ends (50%)
+DESCRIPTION:IPO allotment 2026-10-29 (Scheduled). Date Calc. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:4-unlock_remaining_50pct_90d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-4-90-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
-SUMMARY:EAAA India Alternatives anchor lock-in (90-day)
-DESCRIPTION:90-day: remaining 50% of anchor shares unlock. Allotment 2026-10-29 (Scheduled). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:EAAA India Alternatives: anchor 90-day lock-in ends (remaining 50%)
+DESCRIPTION:IPO allotment 2026-10-29 (Scheduled). Date Calc. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:5-unlock_50pct_30d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-5-30-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
-SUMMARY:BLS Polymers anchor lock-in (30-day)
-DESCRIPTION:30-day: 50% of anchor shares unlock. Allotment 2026-10-30 (Scheduled). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:BLS Polymers: anchor 30-day lock-in ends (50%)
+DESCRIPTION:IPO allotment 2026-10-30 (Scheduled). Date Calc. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:5-unlock_remaining_50pct_90d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-5-90-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
-SUMMARY:BLS Polymers anchor lock-in (90-day)
-DESCRIPTION:90-day: remaining 50% of anchor shares unlock. Allotment 2026-10-30 (Scheduled). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:BLS Polymers: anchor 90-day lock-in ends (remaining 50%)
+DESCRIPTION:IPO allotment 2026-10-30 (Scheduled). Date Calc. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:6-unlock_50pct_30d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-6-30-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
-SUMMARY:SFC Environmental Technologies anchor lock-in (30-day)
-DESCRIPTION:30-day: 50% of anchor shares unlock. Allotment 2026-10-30 (Scheduled). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:SFC Environmental Technologies: anchor 30-day lock-in ends (50%)
+DESCRIPTION:IPO allotment 2026-10-30 (Scheduled). Date Calc. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:6-unlock_remaining_50pct_90d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-6-90-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
-SUMMARY:SFC Environmental Technologies anchor lock-in (90-day)
-DESCRIPTION:90-day: remaining 50% of anchor shares unlock. Allotment 2026-10-30 (Scheduled). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:SFC Environmental Technologies: anchor 90-day lock-in ends (remaining 50%)
+DESCRIPTION:IPO allotment 2026-10-30 (Scheduled). Date Calc. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:7-unlock_50pct_30d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-7-30-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
-SUMMARY:M.K. Sons Fine Jewels anchor lock-in (30-day)
-DESCRIPTION:30-day: 50% of anchor shares unlock. Allotment 2026-11-02 (Finalised). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:M.K. Sons Fine Jewels: anchor 30-day lock-in ends (50%)
+DESCRIPTION:IPO allotment 2026-11-02 (Finalised). Date Calc. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:7-unlock_remaining_50pct_90d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-7-90-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
-SUMMARY:M.K. Sons Fine Jewels anchor lock-in (90-day)
-DESCRIPTION:90-day: remaining 50% of anchor shares unlock. Allotment 2026-11-02 (Finalised). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:M.K. Sons Fine Jewels: anchor 90-day lock-in ends (remaining 50%)
+DESCRIPTION:IPO allotment 2026-11-02 (Finalised). Date Calc. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:8-unlock_50pct_30d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-8-30-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
-SUMMARY:Bombay Coated and Special Steels anchor lock-in (30-day)
-DESCRIPTION:30-day: 50% of anchor shares unlock. Allotment 2026-11-03 (Finalised). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:Bombay Coated and Special Steels: anchor 30-day lock-in ends (50%)
+DESCRIPTION:IPO allotment 2026-11-03 (Finalised). Date Calc. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:8-unlock_remaining_50pct_90d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-8-90-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
-SUMMARY:Bombay Coated and Special Steels anchor lock-in (90-day)
-DESCRIPTION:90-day: remaining 50% of anchor shares unlock. Allotment 2026-11-03 (Finalised). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:Bombay Coated and Special Steels: anchor 90-day lock-in ends (remaining 50%)
+DESCRIPTION:IPO allotment 2026-11-03 (Finalised). Date Calc. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:9-unlock_50pct_30d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-9-30-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
-SUMMARY:Johnsoncab Electricals anchor lock-in (30-day)
-DESCRIPTION:30-day: 50% of anchor shares unlock. Allotment 2026-11-04 (Scheduled). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:Johnsoncab Electricals: anchor 30-day lock-in ends (50%)
+DESCRIPTION:IPO allotment 2026-11-04 (Scheduled). Date Stated. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:9-unlock_remaining_50pct_90d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-9-90-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
-SUMMARY:Johnsoncab Electricals anchor lock-in (90-day)
-DESCRIPTION:90-day: remaining 50% of anchor shares unlock. Allotment 2026-11-04 (Scheduled). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:Johnsoncab Electricals: anchor 90-day lock-in ends (remaining 50%)
+DESCRIPTION:IPO allotment 2026-11-04 (Scheduled). Date Stated. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:10-unlock_50pct_30d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-10-30-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
-SUMMARY:Crystal Crop Protection anchor lock-in (30-day)
-DESCRIPTION:30-day: 50% of anchor shares unlock. Allotment 2026-11-23 (Tentative). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:Crystal Crop Protection: anchor 30-day lock-in ends (50%)
+DESCRIPTION:IPO allotment 2026-11-23 (Finalised). Date Calc. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:10-unlock_remaining_50pct_90d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-10-90-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
-SUMMARY:Crystal Crop Protection anchor lock-in (90-day)
-DESCRIPTION:90-day: remaining 50% of anchor shares unlock. Allotment 2026-11-23 (Tentative). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:Crystal Crop Protection: anchor 90-day lock-in ends (remaining 50%)
+DESCRIPTION:IPO allotment 2026-11-23 (Finalised). Date Calc. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:11-unlock_50pct_30d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-11-30-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
-SUMMARY:Elevate Campuses anchor lock-in (30-day)
-DESCRIPTION:30-day: 50% of anchor shares unlock. Allotment 2026-09-28 (Finalised). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:Elevate Campuses: anchor 30-day lock-in ends (50%)
+DESCRIPTION:IPO allotment 2026-09-28 (Finalised). Date Stated. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:11-unlock_remaining_50pct_90d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-11-90-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-SUMMARY:Elevate Campuses anchor lock-in (90-day)
-DESCRIPTION:90-day: remaining 50% of anchor shares unlock. Allotment 2026-09-28 (Finalised). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:Elevate Campuses: anchor 90-day lock-in ends (remaining 50%)
+DESCRIPTION:IPO allotment 2026-09-28 (Finalised). Date Calc. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:12-unlock_50pct_30d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-12-30-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
-SUMMARY:Swastika Infra anchor lock-in (30-day)
-DESCRIPTION:30-day: 50% of anchor shares unlock. Allotment 2026-09-28 (Finalised). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:Swastika Infra: anchor 30-day lock-in ends (50%)
+DESCRIPTION:IPO allotment 2026-09-28 (Finalised). Date Stated. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:12-unlock_remaining_50pct_90d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-12-90-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-SUMMARY:Swastika Infra anchor lock-in (90-day)
-DESCRIPTION:90-day: remaining 50% of anchor shares unlock. Allotment 2026-09-28 (Finalised). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:Swastika Infra: anchor 90-day lock-in ends (remaining 50%)
+DESCRIPTION:IPO allotment 2026-09-28 (Finalised). Date Calc. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:13-unlock_50pct_30d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-13-30-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
-SUMMARY:Armee Infotech anchor lock-in (30-day)
-DESCRIPTION:30-day: 50% of anchor shares unlock. Allotment 2026-09-28 (Finalised). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:Armee Infotech: anchor 30-day lock-in ends (50%)
+DESCRIPTION:IPO allotment 2026-09-28 (Finalised). Date Stated. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:13-unlock_remaining_50pct_90d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-13-90-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-SUMMARY:Armee Infotech anchor lock-in (90-day)
-DESCRIPTION:90-day: remaining 50% of anchor shares unlock. Allotment 2026-09-28 (Finalised). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:Armee Infotech: anchor 90-day lock-in ends (remaining 50%)
+DESCRIPTION:IPO allotment 2026-09-28 (Finalised). Date Calc. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:14-unlock_50pct_30d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-14-30-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
-SUMMARY:Moneyview anchor lock-in (30-day)
-DESCRIPTION:30-day: 50% of anchor shares unlock. Allotment 2026-09-29 (Finalised). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:Moneyview: anchor 30-day lock-in ends (50%)
+DESCRIPTION:IPO allotment 2026-09-29 (Finalised). Date Stated. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:14-unlock_remaining_50pct_90d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-14-90-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-SUMMARY:Moneyview anchor lock-in (90-day)
-DESCRIPTION:90-day: remaining 50% of anchor shares unlock. Allotment 2026-09-29 (Finalised). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:Moneyview: anchor 90-day lock-in ends (remaining 50%)
+DESCRIPTION:IPO allotment 2026-09-29 (Finalised). Date Calc. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:15-unlock_50pct_30d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-15-30-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
-SUMMARY:A-One Steels India anchor lock-in (30-day)
-DESCRIPTION:30-day: 50% of anchor shares unlock. Allotment 2026-09-29 (Finalised). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:A-One Steels India: anchor 30-day lock-in ends (50%)
+DESCRIPTION:IPO allotment 2026-09-29 (Finalised). Date Calc. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:15-unlock_remaining_50pct_90d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-15-90-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-SUMMARY:A-One Steels India anchor lock-in (90-day)
-DESCRIPTION:90-day: remaining 50% of anchor shares unlock. Allotment 2026-09-29 (Finalised). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:A-One Steels India: anchor 90-day lock-in ends (remaining 50%)
+DESCRIPTION:IPO allotment 2026-09-29 (Finalised). Date Calc. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:16-unlock_50pct_30d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-16-30-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
-SUMMARY:Acevector (Snapdeal) anchor lock-in (30-day)
-DESCRIPTION:30-day: 50% of anchor shares unlock. Allotment 2026-09-30 (Finalised). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:Acevector (Snapdeal): anchor 30-day lock-in ends (50%)
+DESCRIPTION:IPO allotment 2026-09-30 (Finalised). Date Stated. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:16-unlock_remaining_50pct_90d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-16-90-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-SUMMARY:Acevector (Snapdeal) anchor lock-in (90-day)
-DESCRIPTION:90-day: remaining 50% of anchor shares unlock. Allotment 2026-09-30 (Finalised). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:Acevector (Snapdeal): anchor 90-day lock-in ends (remaining 50%)
+DESCRIPTION:IPO allotment 2026-09-30 (Finalised). Date Stated. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:17-unlock_50pct_30d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-17-30-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
-SUMMARY:Orient Cables India anchor lock-in (30-day)
-DESCRIPTION:30-day: 50% of anchor shares unlock. Allotment 2026-09-30 (Finalised). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:Orient Cables India: anchor 30-day lock-in ends (50%)
+DESCRIPTION:IPO allotment 2026-09-30 (Finalised). Date Stated. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:17-unlock_remaining_50pct_90d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-17-90-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-SUMMARY:Orient Cables India anchor lock-in (90-day)
-DESCRIPTION:90-day: remaining 50% of anchor shares unlock. Allotment 2026-09-30 (Finalised). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:Orient Cables India: anchor 90-day lock-in ends (remaining 50%)
+DESCRIPTION:IPO allotment 2026-09-30 (Finalised). Date Stated. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:18-unlock_50pct_30d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-18-30-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
-SUMMARY:Runwal Enterprises anchor lock-in (30-day)
-DESCRIPTION:30-day: 50% of anchor shares unlock. Allotment 2026-09-30 (Finalised). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:Runwal Enterprises: anchor 30-day lock-in ends (50%)
+DESCRIPTION:IPO allotment 2026-09-30 (Finalised). Date Stated. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:18-unlock_remaining_50pct_90d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-18-90-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-SUMMARY:Runwal Enterprises anchor lock-in (90-day)
-DESCRIPTION:90-day: remaining 50% of anchor shares unlock. Allotment 2026-09-30 (Finalised). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:Runwal Enterprises: anchor 90-day lock-in ends (remaining 50%)
+DESCRIPTION:IPO allotment 2026-09-30 (Finalised). Date Stated. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:19-unlock_50pct_30d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-19-30-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
-SUMMARY:German Green Steel and Power anchor lock-in (30-day)
-DESCRIPTION:30-day: 50% of anchor shares unlock. Allotment 2026-09-30 (Finalised). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:German Green Steel and Power: anchor 30-day lock-in ends (50%)
+DESCRIPTION:IPO allotment 2026-09-30 (Finalised). Date Stated. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:19-unlock_remaining_50pct_90d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-19-90-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-SUMMARY:German Green Steel and Power anchor lock-in (90-day)
-DESCRIPTION:90-day: remaining 50% of anchor shares unlock. Allotment 2026-09-30 (Finalised). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:German Green Steel and Power: anchor 90-day lock-in ends (remaining 50%)
+DESCRIPTION:IPO allotment 2026-09-30 (Finalised). Date Stated. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20-unlock_50pct_30d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-20-30-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
-SUMMARY:SRIT India anchor lock-in (30-day)
-DESCRIPTION:30-day: 50% of anchor shares unlock. Allotment 2026-10-01 (Finalised). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:SRIT India: anchor 30-day lock-in ends (50%)
+DESCRIPTION:IPO allotment 2026-10-01 (Finalised). Date Stated. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20-unlock_remaining_50pct_90d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-20-90-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-SUMMARY:SRIT India anchor lock-in (90-day)
-DESCRIPTION:90-day: remaining 50% of anchor shares unlock. Allotment 2026-10-01 (Finalised). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:SRIT India: anchor 90-day lock-in ends (remaining 50%)
+DESCRIPTION:IPO allotment 2026-10-01 (Finalised). Date Stated. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:21-unlock_50pct_30d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-21-30-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
-SUMMARY:Shah Investors Home anchor lock-in (30-day)
-DESCRIPTION:30-day: 50% of anchor shares unlock. Allotment 2026-10-01 (Finalised). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:Shah Investors Home: anchor 30-day lock-in ends (50%)
+DESCRIPTION:IPO allotment 2026-10-01 (Finalised). Date Stated. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:21-unlock_remaining_50pct_90d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-21-90-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-SUMMARY:Shah Investors Home anchor lock-in (90-day)
-DESCRIPTION:90-day: remaining 50% of anchor shares unlock. Allotment 2026-10-01 (Finalised). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:Shah Investors Home: anchor 90-day lock-in ends (remaining 50%)
+DESCRIPTION:IPO allotment 2026-10-01 (Finalised). Date Stated. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:22-unlock_50pct_30d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-22-30-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
-SUMMARY:Shree TNB Polymers anchor lock-in (30-day)
-DESCRIPTION:30-day: 50% of anchor shares unlock. Allotment 2026-10-06 (Finalised). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:Shree TNB Polymers: anchor 30-day lock-in ends (50%)
+DESCRIPTION:IPO allotment 2026-10-06 (Finalised). Date Stated. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:22-unlock_remaining_50pct_90d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-22-90-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
-SUMMARY:Shree TNB Polymers anchor lock-in (90-day)
-DESCRIPTION:90-day: remaining 50% of anchor shares unlock. Allotment 2026-10-06 (Finalised). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:Shree TNB Polymers: anchor 90-day lock-in ends (remaining 50%)
+DESCRIPTION:IPO allotment 2026-10-06 (Finalised). Date Stated. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:23-unlock_50pct_30d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-23-30-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
-SUMMARY:HD Fire Protect anchor lock-in (30-day)
-DESCRIPTION:30-day: 50% of anchor shares unlock. Allotment 2026-10-16 (Scheduled). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:HD Fire Protect: anchor 30-day lock-in ends (50%)
+DESCRIPTION:IPO allotment 2026-10-16 (Scheduled). Date Calc. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:23-unlock_remaining_50pct_90d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-23-90-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-SUMMARY:HD Fire Protect anchor lock-in (90-day)
-DESCRIPTION:90-day: remaining 50% of anchor shares unlock. Allotment 2026-10-16 (Scheduled). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:HD Fire Protect: anchor 90-day lock-in ends (remaining 50%)
+DESCRIPTION:IPO allotment 2026-10-16 (Scheduled). Date Calc. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:24-unlock_50pct_30d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-24-30-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
-SUMMARY:Vaibhav Vyapaar anchor lock-in (30-day)
-DESCRIPTION:30-day: 50% of anchor shares unlock. Allotment 2026-10-16 (Scheduled). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:Vaibhav Vyapaar: anchor 30-day lock-in ends (50%)
+DESCRIPTION:IPO allotment 2026-10-16 (Scheduled). Date Calc. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:24-unlock_remaining_50pct_90d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-24-90-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-SUMMARY:Vaibhav Vyapaar anchor lock-in (90-day)
-DESCRIPTION:90-day: remaining 50% of anchor shares unlock. Allotment 2026-10-16 (Scheduled). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:Vaibhav Vyapaar: anchor 90-day lock-in ends (remaining 50%)
+DESCRIPTION:IPO allotment 2026-10-16 (Scheduled). Date Calc. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:25-unlock_50pct_30d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-25-30-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
-SUMMARY:Fusion CX anchor lock-in (30-day)
-DESCRIPTION:30-day: 50% of anchor shares unlock. Allotment 2026-10-19 (Finalised). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:Fusion CX: anchor 30-day lock-in ends (50%)
+DESCRIPTION:IPO allotment 2026-10-19 (Finalised). Date Stated. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:25-unlock_remaining_50pct_90d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-25-90-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-SUMMARY:Fusion CX anchor lock-in (90-day)
-DESCRIPTION:90-day: remaining 50% of anchor shares unlock. Allotment 2026-10-19 (Finalised). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:Fusion CX: anchor 90-day lock-in ends (remaining 50%)
+DESCRIPTION:IPO allotment 2026-10-19 (Finalised). Date Stated. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:26-unlock_50pct_30d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-26-30-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
-SUMMARY:Ravita Engineering Services anchor lock-in (30-day)
-DESCRIPTION:30-day: 50% of anchor shares unlock. Allotment 2026-10-19 (Finalised). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:Ravita Engineering Services: anchor 30-day lock-in ends (50%)
+DESCRIPTION:IPO allotment 2026-10-19 (Finalised). Date Calc. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:26-unlock_remaining_50pct_90d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-26-90-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-SUMMARY:Ravita Engineering Services anchor lock-in (90-day)
-DESCRIPTION:90-day: remaining 50% of anchor shares unlock. Allotment 2026-10-19 (Finalised). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:Ravita Engineering Services: anchor 90-day lock-in ends (remaining 50%)
+DESCRIPTION:IPO allotment 2026-10-19 (Finalised). Date Calc. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:27-unlock_50pct_30d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-27-30-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
-SUMMARY:Zetwerk anchor lock-in (30-day)
-DESCRIPTION:30-day: 50% of anchor shares unlock. Allotment 2026-10-21 (Finalised). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:Zetwerk: anchor 30-day lock-in ends (50%)
+DESCRIPTION:IPO allotment 2026-10-21 (Finalised). Date Calc. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:27-unlock_remaining_50pct_90d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-27-90-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
-SUMMARY:Zetwerk anchor lock-in (90-day)
-DESCRIPTION:90-day: remaining 50% of anchor shares unlock. Allotment 2026-10-21 (Finalised). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:Zetwerk: anchor 90-day lock-in ends (remaining 50%)
+DESCRIPTION:IPO allotment 2026-10-21 (Finalised). Date Calc. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:28-unlock_50pct_30d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-28-30-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
-SUMMARY:Bonfiglioli Transmissions anchor lock-in (30-day)
-DESCRIPTION:30-day: 50% of anchor shares unlock. Allotment 2026-10-21 (Finalised). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:Bonfiglioli Transmissions: anchor 30-day lock-in ends (50%)
+DESCRIPTION:IPO allotment 2026-10-21 (Finalised). Date Calc. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:28-unlock_remaining_50pct_90d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-28-90-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
-SUMMARY:Bonfiglioli Transmissions anchor lock-in (90-day)
-DESCRIPTION:90-day: remaining 50% of anchor shares unlock. Allotment 2026-10-21 (Finalised). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:Bonfiglioli Transmissions: anchor 90-day lock-in ends (remaining 50%)
+DESCRIPTION:IPO allotment 2026-10-21 (Finalised). Date Calc. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:29-unlock_50pct_30d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-29-30-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
-SUMMARY:Tonbo Imaging India anchor lock-in (30-day)
-DESCRIPTION:30-day: 50% of anchor shares unlock. Allotment 2026-10-21 (Finalised). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:Tonbo Imaging India: anchor 30-day lock-in ends (50%)
+DESCRIPTION:IPO allotment 2026-10-21 (Finalised). Date Calc. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:29-unlock_remaining_50pct_90d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-29-90-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
-SUMMARY:Tonbo Imaging India anchor lock-in (90-day)
-DESCRIPTION:90-day: remaining 50% of anchor shares unlock. Allotment 2026-10-21 (Finalised). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:Tonbo Imaging India: anchor 90-day lock-in ends (remaining 50%)
+DESCRIPTION:IPO allotment 2026-10-21 (Finalised). Date Calc. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:30-unlock_50pct_30d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-30-30-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
-SUMMARY:Sahajanand Medical Technologies anchor lock-in (30-day)
-DESCRIPTION:30-day: 50% of anchor shares unlock. Allotment 2026-10-21 (Finalised). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:Sahajanand Medical Technologies: anchor 30-day lock-in ends (50%)
+DESCRIPTION:IPO allotment 2026-10-21 (Finalised). Date Calc. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:30-unlock_remaining_50pct_90d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-30-90-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
-SUMMARY:Sahajanand Medical Technologies anchor lock-in (90-day)
-DESCRIPTION:90-day: remaining 50% of anchor shares unlock. Allotment 2026-10-21 (Finalised). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:Sahajanand Medical Technologies: anchor 90-day lock-in ends (remaining 50%)
+DESCRIPTION:IPO allotment 2026-10-21 (Finalised). Date Calc. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:31-unlock_50pct_30d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-31-30-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
-SUMMARY:Shellz India anchor lock-in (30-day)
-DESCRIPTION:30-day: 50% of anchor shares unlock. Allotment 2026-10-21 (Finalised). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:Shellz India: anchor 30-day lock-in ends (50%)
+DESCRIPTION:IPO allotment 2026-10-21 (Finalised). Date Stated. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:31-unlock_remaining_50pct_90d@iposcouter.com
-DTSTAMP:20261125T000000Z
+UID:iposcouter-31-90-day@iposcouter.com
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
-SUMMARY:Shellz India anchor lock-in (90-day)
-DESCRIPTION:90-day: remaining 50% of anchor shares unlock. Allotment 2026-10-21 (Finalised). Unlock allows selling\, it does not mean anchors will sell. Not investment advice. Source: https://iposcouter.com/anchor-lock-in-dates/
+SUMMARY:Shellz India: anchor 90-day lock-in ends (remaining 50%)
+DESCRIPTION:IPO allotment 2026-10-21 (Finalised). Date Stated. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iposcouter-32-30-day@iposcouter.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Mahanadi Coalfields: anchor 30-day lock-in ends (50%)
+DESCRIPTION:IPO allotment 2026-11-25 (Finalised). Date Calc. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iposcouter-32-90-day@iposcouter.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:Mahanadi Coalfields: anchor 90-day lock-in ends (remaining 50%)
+DESCRIPTION:IPO allotment 2026-11-25 (Finalised). Date Calc. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iposcouter-33-30-day@iposcouter.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Foodlink F&B Holdings (India): anchor 30-day lock-in ends (50%)
+DESCRIPTION:IPO allotment 2026-12-01 (Scheduled). Date Calc. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iposcouter-33-90-day@iposcouter.com
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Foodlink F&B Holdings (India): anchor 90-day lock-in ends (remaining 50%)
+DESCRIPTION:IPO allotment 2026-12-01 (Scheduled). Date Calc. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
