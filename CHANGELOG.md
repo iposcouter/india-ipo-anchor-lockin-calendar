@@ -9,6 +9,7 @@
 - `listing_performance_brlm.csv` now has 40 mainboard IPOs (was 35), and lead managers and registrar are filled for every row. The fuller version, with SME issues and scorecards, is in the lead manager repository.
 - ICS calendar now has 96 events.
 - All 48 rows were compared by script with the live tracker on 22 Dec 2026 and match.
+- Correction, same day: `listing_performance_brlm.csv` now names all 19 lead managers of Jio Platforms (it had 5). No other row changed.
 
 ## v2026.12.1 - 22 Dec 2026
 - 45 IPOs (was 33). Added 12 mainboard issues listed 8 to 18 Dec 2026: Matangi Rubber, Monomark Engineering, Swara Baby Products, Encube Ethicals, Integris Medtech, TMC Transformers, Travelstack Tech, Milestone Gears, InCred Holdings, Veritas Finance, Atomberg Technologies, PRISM (OYO).
