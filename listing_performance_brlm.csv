@@ -26,11 +26,16 @@ id,ipo_name,issue_price_inr,listing_open_inr,listing_open_tag,open_vs_issue_pct,
 30,Sahajanand Medical Technologies,344,371.15,Confirmed,7.9,Motilal Oswal Investment Advisors; Avendus Capital; HSBC Securities; Nuvama Wealth Management,MUFG Intime India,https://iposcouter.com/sahajanand-medical-technologies-ipo/
 32,Mahanadi Coalfields,136,134,Confirmed,-1.5,SBI Capital Markets; Axis Capital; BOB Capital Markets; IDBI Capital Markets and Securities; IIFL Capital Services,KFin Technologies,https://iposcouter.com/mahanadi-coalfields-ipo/
 33,Foodlink F&B Holdings (India),191,192,Reported,0.5,Equirus Capital; JM Financial,MUFG Intime India,https://iposcouter.com/foodlink-fb-holdings-ipo/
-34,Matangi Rubber,172,172,Reported,0.0,,,https://iposcouter.com/matangi-rubber-ipo/
-35,Monomark Engineering,65,77,Reported,18.5,,,https://iposcouter.com/monomark-engineering-ipo/
-36,Swara Baby Products,111,112.10,Reported,1.0,,,https://iposcouter.com/swara-baby-products-ipo/
+34,Matangi Rubber,172,172,Reported,0.0,Sarthi Capital Advisors,Bigshare Services,https://iposcouter.com/matangi-rubber-ipo/
+35,Monomark Engineering,65,77,Reported,18.5,Holani Consultants,Bigshare Services,https://iposcouter.com/monomark-engineering-ipo/
+36,Swara Baby Products,111,112.10,Reported,1.0,JM Financial; Avendus Capital,MUFG Intime India,https://iposcouter.com/swara-baby-products-ipo/
 37,Encube Ethicals,657,945,Reported,43.8,JM Financial; Axis Capital; Kotak Mahindra Capital,MUFG Intime India,https://iposcouter.com/encube-ethicals-ipo/
 38,Integris Medtech,473,480,Confirmed,1.5,ICICI Securities; Axis Capital; Citigroup Global Markets India; IIFL Capital Services,KFin Technologies,https://iposcouter.com/integris-medtech-ipo/
-39,TMC Transformers (India),642,700,Confirmed,9.0,,,https://iposcouter.com/tmc-transformers-ipo/
-40,Travelstack Tech,175,173.90,Confirmed,-0.6,,,https://iposcouter.com/travelstack-tech-ipo/
-41,Milestone Gears,222,227,Reported,2.3,,,https://iposcouter.com/milestone-gears-ipo/
+39,TMC Transformers (India),642,700,Confirmed,9.0,Anand Rathi Advisors; Intensive Fiscal Services,MUFG Intime India,https://iposcouter.com/tmc-transformers-ipo/
+40,Travelstack Tech,175,173.90,Confirmed,-0.6,Motilal Oswal Investment Advisors; IIFL Capital Services; Nuvama Wealth Management,MUFG Intime India,https://iposcouter.com/travelstack-tech-ipo/
+41,Milestone Gears,222,227,Reported,2.3,JM Financial; Axis Capital; Motilal Oswal Investment Advisors,KFin Technologies,https://iposcouter.com/milestone-gears-ipo/
+42,InCred Holdings,130,129.80,Reported,-0.2,IIFL Capital Services; InCred Capital; Kotak Mahindra Capital; Nomura; UBS Securities India,MUFG Intime India,https://iposcouter.com/incred-holdings-ipo/
+43,Veritas Finance,351,325,Reported,-7.4,ICICI Securities; IIFL Capital Services; JM Financial; SBI Capital Markets,KFin Technologies,https://iposcouter.com/veritas-finance-ipo/
+44,Atomberg Technologies,127,166,Reported,30.7,ICICI Securities; Avendus Capital; IIFL Capital Services,MUFG Intime India,https://iposcouter.com/atomberg-ipo/
+45,PRISM (OYO),13,13.50,Reported,3.8,Axis Capital; Citigroup Global Markets India; Goldman Sachs; ICICI Securities; JM Financial; SBI Capital Markets; Intensive Fiscal Services; InCred Capital,MUFG Intime India,https://iposcouter.com/oyo-ipo/
+46,National Stock Exchange of India (NSE),1785,1800,Reported,0.8,Kotak Mahindra Capital; JM Financial; Morgan Stanley; Citigroup Global Markets India; HSBC Securities; J.P. Morgan India; Anand Rathi Advisors; Avendus Capital; Axis Capital; DAM Capital Advisors; Equirus Capital; HDFC Bank; ICICI Securities; IDBI Capital Markets and Securities; IIFL Capital Services; Motilal Oswal Investment Advisors; Nuvama Wealth Management; Pantomath Capital; 360 ONE WAM,MUFG Intime India,https://iposcouter.com/nse-ipo/

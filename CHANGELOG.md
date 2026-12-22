@@ -1,5 +1,15 @@
 # Changelog
 
+## v2026.12.2 - 22 Dec 2026
+- 48 IPOs (was 45). Added National Stock Exchange of India (NSE), Svatantra Microfin and Carlsberg India.
+- PRISM (OYO): anchor book 1,507 crore added (Reported).
+- `allotment_date_status` is now `Finalised` for 11 issues that have since listed (ids 33 to 43).
+- New file `upcoming_unlocks.csv`: every lock-in expiry from 23 Dec 2026 in date order, with the first trading session on or after it.
+- New notebook `analysis.ipynb`: how the calendar is built, unlocks by month and the January 2027 schedule.
+- `listing_performance_brlm.csv` now has 40 mainboard IPOs (was 35), and lead managers and registrar are filled for every row. The fuller version, with SME issues and scorecards, is in the lead manager repository.
+- ICS calendar now has 96 events.
+- All 48 rows were compared by script with the live tracker on 22 Dec 2026 and match.
+
 ## v2026.12.1 - 22 Dec 2026
 - 45 IPOs (was 33). Added 12 mainboard issues listed 8 to 18 Dec 2026: Matangi Rubber, Monomark Engineering, Swara Baby Products, Encube Ethicals, Integris Medtech, TMC Transformers, Travelstack Tech, Milestone Gears, InCred Holdings, Veritas Finance, Atomberg Technologies, PRISM (OYO).
 - Foodlink F&B Holdings: issue price 191, listing open 192, anchor book 162 crore (Reported).

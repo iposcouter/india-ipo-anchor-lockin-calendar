@@ -1,0 +1,65 @@
+lockin_expiry,first_trading_session,ipo_name,segment,tranche,anchor_book_inr_cr,anchor_book_tag,half_book_at_issue_price_inr_cr,allotment_date_status,id
+2026-12-23,2026-12-23,Crystal Crop Protection,Mainboard,30-day (first 50%),135.96,Confirmed,67.98,Finalised,10
+2026-12-25,2026-12-28,Mahanadi Coalfields,Mainboard,30-day (first 50%),2295.25,Confirmed,1147.63,Finalised,32
+2026-12-27,2026-12-28,Elevate Campuses,Mainboard,90-day (last 50%),945,Confirmed,472.50,Finalised,11
+2026-12-27,2026-12-28,Swastika Infra,Mainboard,90-day (last 50%),48.26,Confirmed,24.13,Finalised,12
+2026-12-27,2026-12-28,Armee Infotech,Mainboard,90-day (last 50%),39.94,Confirmed,19.97,Finalised,13
+2026-12-28,2026-12-28,Moneyview,Mainboard,90-day (last 50%),327.50,Confirmed,163.75,Finalised,14
+2026-12-28,2026-12-28,A-One Steels India,Mainboard,90-day (last 50%),120.90,Confirmed,60.45,Finalised,15
+2026-12-29,2026-12-29,Acevector (Snapdeal),Mainboard,90-day (last 50%),189,Confirmed,94.50,Finalised,16
+2026-12-29,2026-12-29,Orient Cables India,Mainboard,90-day (last 50%),165.60,Confirmed,82.80,Finalised,17
+2026-12-29,2026-12-29,Runwal Enterprises,Mainboard,90-day (last 50%),148.95,Confirmed,74.48,Finalised,18
+2026-12-29,2026-12-29,German Green Steel and Power,Mainboard,90-day (last 50%),91.17,Confirmed,45.59,Finalised,19
+2026-12-30,2026-12-30,SRIT India,Mainboard,90-day (last 50%),65.52,Confirmed,32.76,Finalised,20
+2026-12-30,2026-12-30,Shah Investors Home,Mainboard,90-day (last 50%),27.05,Confirmed,13.53,Finalised,21
+2026-12-31,2026-12-31,Foodlink F&B Holdings (India),Mainboard,30-day (first 50%),162,Reported,81.00,Finalised,33
+2027-01-03,2027-01-04,Matangi Rubber,Mainboard,30-day (first 50%),,Not stated,,Finalised,34
+2027-01-04,2027-01-04,Shree TNB Polymers,SME,90-day (last 50%),9.04,Confirmed,4.52,Finalised,22
+2027-01-06,2027-01-06,Swara Baby Products,Mainboard,30-day (first 50%),239.62,Reported,119.81,Finalised,36
+2027-01-06,2027-01-06,Monomark Engineering,Mainboard,30-day (first 50%),52.59,Reported,26.30,Finalised,35
+2027-01-07,2027-01-07,Encube Ethicals,Mainboard,30-day (first 50%),,Not stated,,Finalised,37
+2027-01-08,2027-01-08,Integris Medtech,Mainboard,30-day (first 50%),500.67,Confirmed,250.34,Finalised,38
+2027-01-08,2027-01-08,TMC Transformers (India),Mainboard,30-day (first 50%),,Not stated,,Finalised,39
+2027-01-08,2027-01-08,Travelstack Tech,Mainboard,30-day (first 50%),,Not stated,,Finalised,40
+2027-01-10,2027-01-11,Milestone Gears,Mainboard,30-day (first 50%),292.50,Reported,146.25,Finalised,41
+2027-01-13,2027-01-13,InCred Holdings,Mainboard,30-day (first 50%),,Not stated,,Finalised,42
+2027-01-13,2027-01-13,Veritas Finance,Mainboard,30-day (first 50%),,Not stated,,Finalised,43
+2027-01-14,2027-01-14,HD Fire Protect,Mainboard,90-day (last 50%),213.11,Confirmed,106.56,Scheduled,23
+2027-01-14,2027-01-14,Vaibhav Vyapaar,SME,90-day (last 50%),11.88,Confirmed,5.94,Scheduled,24
+2027-01-15,2027-01-15,PRISM (OYO),Mainboard,30-day (first 50%),1507,Reported,753.50,Finalised,45
+2027-01-15,2027-01-15,Atomberg Technologies,Mainboard,30-day (first 50%),,Not stated,,Finalised,44
+2027-01-17,2027-01-18,Fusion CX,Mainboard,90-day (last 50%),315.90,Confirmed,157.95,Finalised,25
+2027-01-17,2027-01-18,Ravita Engineering Services,SME,90-day (last 50%),33.02,Confirmed,16.51,Finalised,26
+2027-01-19,2027-01-19,Zetwerk,Mainboard,90-day (last 50%),2251.2,Confirmed,1125.60,Finalised,27
+2027-01-19,2027-01-19,Bonfiglioli Transmissions,Mainboard,90-day (last 50%),759.26,Confirmed,379.63,Finalised,28
+2027-01-19,2027-01-19,Tonbo Imaging India,Mainboard,90-day (last 50%),255.4,Confirmed,127.70,Finalised,29
+2027-01-19,2027-01-19,Sahajanand Medical Technologies,Mainboard,90-day (last 50%),140.06,Confirmed,70.03,Finalised,30
+2027-01-19,2027-01-19,Shellz India,SME,90-day (last 50%),16.20,Confirmed,8.10,Finalised,31
+2027-01-20,2027-01-20,Svatantra Microfin,Mainboard,30-day (first 50%),630.87,Reported,315.44,Finalised,47
+2027-01-21,2027-01-21,Carlsberg India,Mainboard,30-day (first 50%),1101.84,Reported,550.92,Scheduled,48
+2027-01-24,2027-01-25,Jio Platforms,Mainboard,90-day (last 50%),8109.85,Confirmed,4054.93,Finalised,1
+2027-01-24,2027-01-25,Paras Healthcare,Mainboard,90-day (last 50%),652.5,Reported,326.25,Finalised,2
+2027-01-26,2027-01-27,Core4 Engineers,SME,90-day (last 50%),14.36,Confirmed,7.18,Scheduled,3
+2027-01-27,2027-01-27,EAAA India Alternatives,Mainboard,90-day (last 50%),,Not stated,,Scheduled,4
+2027-01-28,2027-01-28,BLS Polymers,Mainboard,90-day (last 50%),,Not stated,,Scheduled,5
+2027-01-28,2027-01-28,SFC Environmental Technologies,Mainboard,90-day (last 50%),,Not stated,,Scheduled,6
+2027-01-31,2027-02-01,M.K. Sons Fine Jewels,Mainboard,90-day (last 50%),,Not stated,,Finalised,7
+2027-02-01,2027-02-01,Bombay Coated and Special Steels,Mainboard,90-day (last 50%),54.10,Confirmed,27.05,Finalised,8
+2027-02-02,2027-02-02,Johnsoncab Electricals,SME,90-day (last 50%),15.90,Reported,7.95,Scheduled,9
+2027-02-21,2027-02-22,Crystal Crop Protection,Mainboard,90-day (last 50%),135.96,Confirmed,67.98,Finalised,10
+2027-02-23,2027-02-23,Mahanadi Coalfields,Mainboard,90-day (last 50%),2295.25,Confirmed,1147.63,Finalised,32
+2027-03-01,2027-03-01,Foodlink F&B Holdings (India),Mainboard,90-day (last 50%),162,Reported,81.00,Finalised,33
+2027-03-04,2027-03-04,Matangi Rubber,Mainboard,90-day (last 50%),,Not stated,,Finalised,34
+2027-03-07,2027-03-08,Swara Baby Products,Mainboard,90-day (last 50%),239.62,Reported,119.81,Finalised,36
+2027-03-07,2027-03-08,Monomark Engineering,Mainboard,90-day (last 50%),52.59,Reported,26.30,Finalised,35
+2027-03-08,2027-03-08,Encube Ethicals,Mainboard,90-day (last 50%),,Not stated,,Finalised,37
+2027-03-09,2027-03-09,Integris Medtech,Mainboard,90-day (last 50%),500.67,Confirmed,250.34,Finalised,38
+2027-03-09,2027-03-09,TMC Transformers (India),Mainboard,90-day (last 50%),,Not stated,,Finalised,39
+2027-03-09,2027-03-09,Travelstack Tech,Mainboard,90-day (last 50%),,Not stated,,Finalised,40
+2027-03-11,2027-03-11,Milestone Gears,Mainboard,90-day (last 50%),292.50,Reported,146.25,Finalised,41
+2027-03-14,2027-03-15,InCred Holdings,Mainboard,90-day (last 50%),,Not stated,,Finalised,42
+2027-03-14,2027-03-15,Veritas Finance,Mainboard,90-day (last 50%),,Not stated,,Finalised,43
+2027-03-16,2027-03-16,PRISM (OYO),Mainboard,90-day (last 50%),1507,Reported,753.50,Finalised,45
+2027-03-16,2027-03-16,Atomberg Technologies,Mainboard,90-day (last 50%),,Not stated,,Finalised,44
+2027-03-21,2027-03-22,Svatantra Microfin,Mainboard,90-day (last 50%),630.87,Reported,315.44,Finalised,47
+2027-03-22,2027-03-22,Carlsberg India,Mainboard,90-day (last 50%),1101.84,Reported,550.92,Scheduled,48

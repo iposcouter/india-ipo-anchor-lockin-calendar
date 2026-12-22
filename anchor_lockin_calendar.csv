@@ -31,16 +31,19 @@ id,ipo_name,segment,anchor_book_inr_cr,anchor_book_tag,allotment_date,allotment_
 30,Sahajanand Medical Technologies,Mainboard,140.06,Confirmed,2026-10-21,Finalised,2026-11-20,Calc,2027-01-19,Calc,344,371.15,Confirmed,50% unlocked
 31,Shellz India,SME,16.20,Confirmed,2026-10-21,Finalised,2026-11-20,Stated,2027-01-19,Stated,179,179,Confirmed,50% unlocked
 32,Mahanadi Coalfields,Mainboard,2295.25,Confirmed,2026-11-25,Finalised,2026-12-25,Calc,2027-02-23,Calc,136,134,Confirmed,Fully locked
-33,Foodlink F&B Holdings (India),Mainboard,162,Reported,2026-12-01,Scheduled,2026-12-31,Calc,2027-03-01,Calc,191,192,Reported,Fully locked
-34,Matangi Rubber,Mainboard,,Not stated,2026-12-04,Scheduled,2027-01-03,Calc,2027-03-04,Calc,172,172,Reported,Fully locked
-35,Monomark Engineering,Mainboard,52.59,Reported,2026-12-07,Scheduled,2027-01-06,Calc,2027-03-07,Calc,65,77,Reported,Fully locked
-36,Swara Baby Products,Mainboard,239.62,Reported,2026-12-07,Scheduled,2027-01-06,Calc,2027-03-07,Calc,111,112.10,Reported,Fully locked
-37,Encube Ethicals,Mainboard,,Not stated,2026-12-08,Scheduled,2027-01-07,Calc,2027-03-08,Calc,657,945,Reported,Fully locked
-38,Integris Medtech,Mainboard,500.67,Confirmed,2026-12-09,Scheduled,2027-01-08,Calc,2027-03-09,Calc,473,480,Confirmed,Fully locked
-39,TMC Transformers (India),Mainboard,,Not stated,2026-12-09,Tentative,2027-01-08,Calc,2027-03-09,Calc,642,700,Confirmed,Fully locked
-40,Travelstack Tech,Mainboard,,Not stated,2026-12-09,Tentative,2027-01-08,Calc,2027-03-09,Calc,175,173.90,Confirmed,Fully locked
-41,Milestone Gears,Mainboard,292.50,Reported,2026-12-11,Scheduled,2027-01-10,Calc,2027-03-11,Calc,222,227,Reported,Fully locked
-42,InCred Holdings,Mainboard,,Not stated,2026-12-14,Scheduled,2027-01-13,Calc,2027-03-14,Calc,130,129.80,Reported,Fully locked
-43,Veritas Finance,Mainboard,,Not stated,2026-12-14,Scheduled,2027-01-13,Calc,2027-03-14,Calc,351,325,Reported,Fully locked
+33,Foodlink F&B Holdings (India),Mainboard,162,Reported,2026-12-01,Finalised,2026-12-31,Calc,2027-03-01,Calc,191,192,Reported,Fully locked
+34,Matangi Rubber,Mainboard,,Not stated,2026-12-04,Finalised,2027-01-03,Calc,2027-03-04,Calc,172,172,Reported,Fully locked
+35,Monomark Engineering,Mainboard,52.59,Reported,2026-12-07,Finalised,2027-01-06,Calc,2027-03-07,Calc,65,77,Reported,Fully locked
+36,Swara Baby Products,Mainboard,239.62,Reported,2026-12-07,Finalised,2027-01-06,Calc,2027-03-07,Calc,111,112.10,Reported,Fully locked
+37,Encube Ethicals,Mainboard,,Not stated,2026-12-08,Finalised,2027-01-07,Calc,2027-03-08,Calc,657,945,Reported,Fully locked
+38,Integris Medtech,Mainboard,500.67,Confirmed,2026-12-09,Finalised,2027-01-08,Calc,2027-03-09,Calc,473,480,Confirmed,Fully locked
+39,TMC Transformers (India),Mainboard,,Not stated,2026-12-09,Finalised,2027-01-08,Calc,2027-03-09,Calc,642,700,Confirmed,Fully locked
+40,Travelstack Tech,Mainboard,,Not stated,2026-12-09,Finalised,2027-01-08,Calc,2027-03-09,Calc,175,173.90,Confirmed,Fully locked
+41,Milestone Gears,Mainboard,292.50,Reported,2026-12-11,Finalised,2027-01-10,Calc,2027-03-11,Calc,222,227,Reported,Fully locked
+42,InCred Holdings,Mainboard,,Not stated,2026-12-14,Finalised,2027-01-13,Calc,2027-03-14,Calc,130,129.80,Reported,Fully locked
+43,Veritas Finance,Mainboard,,Not stated,2026-12-14,Finalised,2027-01-13,Calc,2027-03-14,Calc,351,325,Reported,Fully locked
 44,Atomberg Technologies,Mainboard,,Not stated,2026-12-16,Finalised,2027-01-15,Calc,2027-03-16,Calc,127,166,Reported,Fully locked
-45,PRISM (OYO),Mainboard,,Not stated,2026-12-16,Finalised,2027-01-15,Calc,2027-03-16,Calc,13,13.50,Reported,Fully locked
+45,PRISM (OYO),Mainboard,1507,Reported,2026-12-16,Finalised,2027-01-15,Calc,2027-03-16,Calc,13,13.50,Reported,Fully locked
+46,National Stock Exchange of India (NSE),Mainboard,6746,Reported,2026-09-22,Finalised,2026-10-22,Calc,2026-12-21,Calc,1785,1800,Reported,Fully unlocked
+47,Svatantra Microfin,Mainboard,630.87,Reported,2026-12-21,Finalised,2027-01-20,Calc,2027-03-21,Calc,110,,,Fully locked
+48,Carlsberg India,Mainboard,1101.84,Reported,2026-12-22,Scheduled,2027-01-21,Calc,2027-03-22,Calc,425,,,Fully locked
