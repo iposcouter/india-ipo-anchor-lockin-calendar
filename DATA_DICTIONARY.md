@@ -14,9 +14,21 @@
 | `unlock_remaining_50pct_90d` | date | Calc / Stated | Date the remaining 50% can be sold = allotment date + 90 calendar days |
 | `unlock_90d_source` | text | — | As above |
 | `issue_price_inr` | number/text | Confirmed | Final issue price (₹); the price band where the final price is not yet recorded |
-| `listing_open_inr` | number | Confirmed | Listing-day opening price on NSE (₹); blank if not yet listed |
-| `status_as_of_2026_12_02` | text | Calculated | `Fully locked`, `50% unlocked` or `Fully unlocked` on 2 Dec 2026 |
+| `listing_open_inr` | number | see `listing_open_tag` | Listing-day opening price on NSE (₹); blank if not yet listed |
+| `listing_open_tag` | text | — | `Confirmed` (exchange) or `Reported` (media or broker, not yet checked on the exchange) |
+| `status_as_of_2026_12_22` | text | Calculated | `Fully locked`, `50% unlocked` or `Fully unlocked` on 22 Dec 2026 |
 
-All 33 rows were re-checked by script on 2 Dec 2026: every unlock date equals allotment + 30 / + 90 days, and every status matches that date.
+All 45 rows were re-checked by script on 22 Dec 2026: every unlock date equals allotment + 30 / + 90 days, and every status matches that date.
 
-`anchor_lockin_calendar.ics` holds two all-day events per IPO (66 events). Subscribe or import it into Google Calendar, Outlook or Apple Calendar.
+`anchor_lockin_calendar.ics` holds two all-day events per IPO (90 events). Subscribe or import it into Google Calendar, Outlook or Apple Calendar.
+
+# Data dictionary: listing_performance_brlm.csv
+
+35 mainboard IPOs. `id`, `ipo_name`, `issue_price_inr`, `listing_open_inr` and `listing_open_tag` match `anchor_lockin_calendar.csv`.
+
+| Column | Type | Tag | Definition |
+|---|---|---|---|
+| `open_vs_issue_pct` | number | Calculated | (listing open / issue price - 1) x 100, rounded to 0.1 |
+| `lead_managers` | text | - | Book-running lead managers, separated by `;`; blank if not recorded |
+| `registrar` | text | - | Registrar to the issue; blank if not recorded |
+| `review_url` | text | - | IPO Scouter review page |
