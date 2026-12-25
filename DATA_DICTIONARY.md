@@ -6,7 +6,7 @@
 | `ipo_name` | text | Confirmed | Company name as listed |
 | `segment` | text | Confirmed | `Mainboard` or `SME` |
 | `anchor_book_inr_cr` | number | see next column | Total anchor allocation (₹ crore); blank if not stated |
-| `anchor_book_tag` | text | — | `Confirmed` (exchange/company filing), `Reported` (media) or `Not stated` |
+| `anchor_book_tag` | text | — | `Confirmed` (exchange/company filing), `Reported` (media), `Calculated` (anchor shares from the exchange filing x issue price) or `Not stated` |
 | `allotment_date` | date | — | Date of allotment in the IPO (the basis of allotment), from which SEBI counts both anchor lock-in periods. This is not the anchor allocation date, which comes one working day before the issue opens |
 | `allotment_date_status` | text | — | `Finalised`, `Scheduled` or `Tentative`, as recorded from registrar/exchange notices |
 | `unlock_50pct_30d` | date | Calc / Stated | Date 50% of anchor shares can be sold = allotment date + 30 calendar days |
@@ -16,15 +16,15 @@
 | `issue_price_inr` | number/text | Confirmed | Final issue price (₹); the price band where the final price is not yet recorded |
 | `listing_open_inr` | number | see `listing_open_tag` | Listing-day opening price on NSE (₹), or on BSE for the NSE IPO, which is listed on BSE only; blank if not yet listed |
 | `listing_open_tag` | text | — | `Confirmed` (exchange) or `Reported` (media or broker, not yet checked on the exchange) |
-| `status_as_of_2026_12_22` | text | Calculated | `Fully locked`, `50% unlocked` or `Fully unlocked` on 22 Dec 2026 |
+| `status_as_of_2026_12_25` | text | Calculated | `Fully locked`, `50% unlocked` or `Fully unlocked` on 25 Dec 2026 |
 
-All 48 rows were re-checked by script on 22 Dec 2026: every unlock date equals allotment + 30 / + 90 days, and every status matches that date.
+All 49 rows were re-checked by script on 25 Dec 2026: every unlock date equals allotment + 30 / + 90 days, and every status matches that date.
 
-`anchor_lockin_calendar.ics` holds two all-day events per IPO (96 events). Subscribe or import it into Google Calendar, Outlook or Apple Calendar.
+`anchor_lockin_calendar.ics` holds two all-day events per IPO (98 events). Subscribe or import it into Google Calendar, Outlook or Apple Calendar.
 
 # Data dictionary: listing_performance_brlm.csv
 
-40 mainboard IPOs. `id`, `ipo_name`, `issue_price_inr`, `listing_open_inr` and `listing_open_tag` match `anchor_lockin_calendar.csv`.
+42 mainboard IPOs. `id`, `ipo_name`, `issue_price_inr`, `listing_open_inr` and `listing_open_tag` match `anchor_lockin_calendar.csv`.
 
 | Column | Type | Tag | Definition |
 |---|---|---|---|
@@ -35,12 +35,12 @@ All 48 rows were re-checked by script on 22 Dec 2026: every unlock date equals a
 
 # Data dictionary: upcoming_unlocks.csv
 
-One row per lock-in expiry dated 23 Dec 2026 or later, in date order.
+One row per lock-in expiry dated 25 Dec 2026 or later, in date order.
 
 | Column | Type | Tag | Definition |
 |---|---|---|---|
 | `lockin_expiry` | date | Calc / Stated | 30 or 90 calendar days after the IPO allotment date |
-| `first_trading_session` | date | Calculated | First weekday on or after the expiry that is not a holiday we know of (25 Dec 2026 and 26 Jan 2027). Check the exchanges' 2027 holiday lists |
+| `first_trading_session` | date | Calculated | First weekday on or after the expiry that is not a trading holiday (25 Dec 2026, and NSE's 2027 list: 26 Jan, 10 Mar, 22 Mar, 26 Mar) |
 | `tranche` | text | - | `30-day (first 50%)` or `90-day (last 50%)` |
 | `half_book_at_issue_price_inr_cr` | number | Calculated | Half the anchor book in ₹ crore, at issue price; blank if the book is not stated |
 | `id`, `ipo_name`, `segment`, `anchor_book_inr_cr`, `anchor_book_tag`, `allotment_date_status` | | | As in `anchor_lockin_calendar.csv` |

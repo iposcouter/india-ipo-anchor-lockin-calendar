@@ -1,6 +1,6 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//IPO Scouter//Anchor Lock-in Calendar v2026.12.2//EN
+PRODID:-//IPO Scouter//Anchor Lock-in Calendar v2026.12.3//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:India IPO anchor lock-in expiries (IPO Scouter)
 X-WR-TIMEZONE:Asia/Kolkata
@@ -856,7 +856,7 @@ DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Carlsberg India: anchor 30-day lock-in ends (50%)
-DESCRIPTION:IPO allotment 2026-12-22 (Scheduled). Date Calc. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+DESCRIPTION:IPO allotment 2026-12-22 (Finalised). Date Calc. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -865,7 +865,25 @@ DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270323
 SUMMARY:Carlsberg India: anchor 90-day lock-in ends (remaining 50%)
-DESCRIPTION:IPO allotment 2026-12-22 (Scheduled). Date Calc. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+DESCRIPTION:IPO allotment 2026-12-22 (Finalised). Date Calc. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iposcouter-49-30-day@iposcouter.com
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Anjali LabTech: anchor 30-day lock-in ends (50%)
+DESCRIPTION:IPO allotment 2026-12-23 (Finalised). Date Calc. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iposcouter-49-90-day@iposcouter.com
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:Anjali LabTech: anchor 90-day lock-in ends (remaining 50%)
+DESCRIPTION:IPO allotment 2026-12-23 (Finalised). Date Calc. Unlock means anchors may sell\, not that they will. Not investment advice. Source: IPO Scouter https://iposcouter.com/anchor-lock-in-dates/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

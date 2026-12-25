@@ -1,5 +1,4 @@
 lockin_expiry,first_trading_session,ipo_name,segment,tranche,anchor_book_inr_cr,anchor_book_tag,half_book_at_issue_price_inr_cr,allotment_date_status,id
-2026-12-23,2026-12-23,Crystal Crop Protection,Mainboard,30-day (first 50%),135.96,Confirmed,67.98,Finalised,10
 2026-12-25,2026-12-28,Mahanadi Coalfields,Mainboard,30-day (first 50%),2295.25,Confirmed,1147.63,Finalised,32
 2026-12-27,2026-12-28,Elevate Campuses,Mainboard,90-day (last 50%),945,Confirmed,472.50,Finalised,11
 2026-12-27,2026-12-28,Swastika Infra,Mainboard,90-day (last 50%),48.26,Confirmed,24.13,Finalised,12
@@ -36,7 +35,8 @@ lockin_expiry,first_trading_session,ipo_name,segment,tranche,anchor_book_inr_cr,
 2027-01-19,2027-01-19,Sahajanand Medical Technologies,Mainboard,90-day (last 50%),140.06,Confirmed,70.03,Finalised,30
 2027-01-19,2027-01-19,Shellz India,SME,90-day (last 50%),16.20,Confirmed,8.10,Finalised,31
 2027-01-20,2027-01-20,Svatantra Microfin,Mainboard,30-day (first 50%),630.87,Reported,315.44,Finalised,47
-2027-01-21,2027-01-21,Carlsberg India,Mainboard,30-day (first 50%),1101.84,Reported,550.92,Scheduled,48
+2027-01-21,2027-01-21,Carlsberg India,Mainboard,30-day (first 50%),1101.84,Reported,550.92,Finalised,48
+2027-01-22,2027-01-22,Anjali LabTech,Mainboard,30-day (first 50%),330,Calculated,165.00,Finalised,49
 2027-01-24,2027-01-25,Jio Platforms,Mainboard,90-day (last 50%),8109.85,Confirmed,4054.93,Finalised,1
 2027-01-24,2027-01-25,Paras Healthcare,Mainboard,90-day (last 50%),652.5,Reported,326.25,Finalised,2
 2027-01-26,2027-01-27,Core4 Engineers,SME,90-day (last 50%),14.36,Confirmed,7.18,Scheduled,3
@@ -61,5 +61,6 @@ lockin_expiry,first_trading_session,ipo_name,segment,tranche,anchor_book_inr_cr,
 2027-03-14,2027-03-15,Veritas Finance,Mainboard,90-day (last 50%),,Not stated,,Finalised,43
 2027-03-16,2027-03-16,PRISM (OYO),Mainboard,90-day (last 50%),1507,Reported,753.50,Finalised,45
 2027-03-16,2027-03-16,Atomberg Technologies,Mainboard,90-day (last 50%),,Not stated,,Finalised,44
-2027-03-21,2027-03-22,Svatantra Microfin,Mainboard,90-day (last 50%),630.87,Reported,315.44,Finalised,47
-2027-03-22,2027-03-22,Carlsberg India,Mainboard,90-day (last 50%),1101.84,Reported,550.92,Scheduled,48
+2027-03-21,2027-03-23,Svatantra Microfin,Mainboard,90-day (last 50%),630.87,Reported,315.44,Finalised,47
+2027-03-22,2027-03-23,Carlsberg India,Mainboard,90-day (last 50%),1101.84,Reported,550.92,Finalised,48
+2027-03-23,2027-03-23,Anjali LabTech,Mainboard,90-day (last 50%),330,Calculated,165.00,Finalised,49

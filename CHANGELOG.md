@@ -1,5 +1,15 @@
 # Changelog
 
+## v2026.12.3 - 25 Dec 2026
+- 49 IPOs (was 48). Added Anjali LabTech (IPO allotment 23 Dec 2026; anchor book about 330 crore, Calculated as 61,22,447 anchor shares x 539).
+- Carlsberg India: allotment 22 Dec 2026 now Finalised; NSE listing open 509 on 24 Dec 2026 (Confirmed).
+- Svatantra Microfin: NSE listing open 112 on 23 Dec 2026 (Confirmed).
+- `upcoming_unlocks.csv` now uses NSE's 2027 trading holiday list (circular NSE/CMTR/78111, 22 Dec 2026). Correction: the last tranches of Svatantra Microfin and Carlsberg India first trade on Tuesday 23 March 2027, not Monday 22 March, which is Holi.
+- `listing_performance_brlm.csv` now has 42 mainboard IPOs (was 40).
+- New value `Calculated` in `anchor_book_tag`.
+- Status column renamed to `status_as_of_2026_12_25` and recalculated: Mahanadi Coalfields and Crystal Crop Protection moved to 50% unlocked.
+- ICS calendar now has 98 events.
+
 ## v2026.12.2 - 22 Dec 2026
 - 48 IPOs (was 45). Added National Stock Exchange of India (NSE), Svatantra Microfin and Carlsberg India.
 - PRISM (OYO): anchor book 1,507 crore added (Reported).

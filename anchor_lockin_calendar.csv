@@ -1,4 +1,4 @@
-id,ipo_name,segment,anchor_book_inr_cr,anchor_book_tag,allotment_date,allotment_date_status,unlock_50pct_30d,unlock_30d_source,unlock_remaining_50pct_90d,unlock_90d_source,issue_price_inr,listing_open_inr,listing_open_tag,status_as_of_2026_12_22
+id,ipo_name,segment,anchor_book_inr_cr,anchor_book_tag,allotment_date,allotment_date_status,unlock_50pct_30d,unlock_30d_source,unlock_remaining_50pct_90d,unlock_90d_source,issue_price_inr,listing_open_inr,listing_open_tag,status_as_of_2026_12_25
 1,Jio Platforms,Mainboard,8109.85,Confirmed,2026-10-26,Finalised,2026-11-25,Calc,2027-01-24,Calc,1119,1358,Confirmed,50% unlocked
 2,Paras Healthcare,Mainboard,652.5,Reported,2026-10-26,Finalised,2026-11-25,Calc,2027-01-24,Calc,693,720,Confirmed,50% unlocked
 3,Core4 Engineers,SME,14.36,Confirmed,2026-10-28,Scheduled,2026-11-27,Calc,2027-01-26,Calc,93,74.40,Confirmed,50% unlocked
@@ -8,7 +8,7 @@ id,ipo_name,segment,anchor_book_inr_cr,anchor_book_tag,allotment_date,allotment_
 7,M.K. Sons Fine Jewels,Mainboard,,Not stated,2026-11-02,Finalised,2026-12-02,Calc,2027-01-31,Calc,162,171,Confirmed,50% unlocked
 8,Bombay Coated and Special Steels,Mainboard,54.10,Confirmed,2026-11-03,Finalised,2026-12-03,Calc,2027-02-01,Calc,82,91,Confirmed,50% unlocked
 9,Johnsoncab Electricals,SME,15.90,Reported,2026-11-04,Scheduled,2026-12-04,Stated,2027-02-02,Stated,200,238.50,Confirmed,50% unlocked
-10,Crystal Crop Protection,Mainboard,135.96,Confirmed,2026-11-23,Finalised,2026-12-23,Calc,2027-02-21,Calc,272,278,Confirmed,Fully locked
+10,Crystal Crop Protection,Mainboard,135.96,Confirmed,2026-11-23,Finalised,2026-12-23,Calc,2027-02-21,Calc,272,278,Confirmed,50% unlocked
 11,Elevate Campuses,Mainboard,945,Confirmed,2026-09-28,Finalised,2026-10-28,Stated,2026-12-27,Calc,362,356.50,Confirmed,50% unlocked
 12,Swastika Infra,Mainboard,48.26,Confirmed,2026-09-28,Finalised,2026-10-28,Stated,2026-12-27,Calc,185,200,Confirmed,50% unlocked
 13,Armee Infotech,Mainboard,39.94,Confirmed,2026-09-28,Finalised,2026-10-28,Stated,2026-12-27,Calc,375,368.85,Confirmed,50% unlocked
@@ -30,7 +30,7 @@ id,ipo_name,segment,anchor_book_inr_cr,anchor_book_tag,allotment_date,allotment_
 29,Tonbo Imaging India,Mainboard,255.4,Confirmed,2026-10-21,Finalised,2026-11-20,Calc,2027-01-19,Calc,700,1160,Confirmed,50% unlocked
 30,Sahajanand Medical Technologies,Mainboard,140.06,Confirmed,2026-10-21,Finalised,2026-11-20,Calc,2027-01-19,Calc,344,371.15,Confirmed,50% unlocked
 31,Shellz India,SME,16.20,Confirmed,2026-10-21,Finalised,2026-11-20,Stated,2027-01-19,Stated,179,179,Confirmed,50% unlocked
-32,Mahanadi Coalfields,Mainboard,2295.25,Confirmed,2026-11-25,Finalised,2026-12-25,Calc,2027-02-23,Calc,136,134,Confirmed,Fully locked
+32,Mahanadi Coalfields,Mainboard,2295.25,Confirmed,2026-11-25,Finalised,2026-12-25,Calc,2027-02-23,Calc,136,134,Confirmed,50% unlocked
 33,Foodlink F&B Holdings (India),Mainboard,162,Reported,2026-12-01,Finalised,2026-12-31,Calc,2027-03-01,Calc,191,192,Reported,Fully locked
 34,Matangi Rubber,Mainboard,,Not stated,2026-12-04,Finalised,2027-01-03,Calc,2027-03-04,Calc,172,172,Reported,Fully locked
 35,Monomark Engineering,Mainboard,52.59,Reported,2026-12-07,Finalised,2027-01-06,Calc,2027-03-07,Calc,65,77,Reported,Fully locked
@@ -45,5 +45,6 @@ id,ipo_name,segment,anchor_book_inr_cr,anchor_book_tag,allotment_date,allotment_
 44,Atomberg Technologies,Mainboard,,Not stated,2026-12-16,Finalised,2027-01-15,Calc,2027-03-16,Calc,127,166,Reported,Fully locked
 45,PRISM (OYO),Mainboard,1507,Reported,2026-12-16,Finalised,2027-01-15,Calc,2027-03-16,Calc,13,13.50,Reported,Fully locked
 46,National Stock Exchange of India (NSE),Mainboard,6746,Reported,2026-09-22,Finalised,2026-10-22,Calc,2026-12-21,Calc,1785,1800,Reported,Fully unlocked
-47,Svatantra Microfin,Mainboard,630.87,Reported,2026-12-21,Finalised,2027-01-20,Calc,2027-03-21,Calc,110,,,Fully locked
-48,Carlsberg India,Mainboard,1101.84,Reported,2026-12-22,Scheduled,2027-01-21,Calc,2027-03-22,Calc,425,,,Fully locked
+47,Svatantra Microfin,Mainboard,630.87,Reported,2026-12-21,Finalised,2027-01-20,Calc,2027-03-21,Calc,110,112,Confirmed,Fully locked
+48,Carlsberg India,Mainboard,1101.84,Reported,2026-12-22,Finalised,2027-01-21,Calc,2027-03-22,Calc,425,509,Confirmed,Fully locked
+49,Anjali LabTech,Mainboard,330,Calculated,2026-12-23,Finalised,2027-01-22,Calc,2027-03-23,Calc,539,,,Fully locked
