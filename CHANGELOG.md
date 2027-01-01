@@ -1,5 +1,16 @@
 # Changelog
 
+## v2027.01 - 1 Jan 2027
+- 52 IPOs (was 49). Added Supreet Chemicals, Krishna Buildspace and Sagar Defence Engineering (IPO allotment 28 Dec 2026, listed 30 Dec 2026). Their anchor books are Calculated.
+- Anjali LabTech: NSE listing open 807.40 on 28 Dec 2026 (Confirmed).
+- Encube Ethicals: anchor book 846.60 crore added (Calculated: 1,28,85,843 anchor shares from the prospectus, p. 3, x 657).
+- Listing opens of 11 IPOs moved from Reported to Confirmed after a check against the NSE daily price record, or the BSE record for the NSE IPO. No price changed.
+- `allotment_date_status` is now `Finalised` for Core4 Engineers, EAAA India Alternatives, BLS Polymers, SFC Environmental Technologies, Johnsoncab Electricals and HD Fire Protect. Vaibhav Vyapaar is the only `Scheduled` row left.
+- Status column renamed to `status_as_of_2027_01_01` and recalculated: 12 IPOs are now fully unlocked.
+- January 2027 totals: 35 expiries (was 32) and about 9,976 crore for half of the 25 recorded books (was 8,718 crore for 21 books).
+- `upcoming_unlocks.csv` now starts on 1 Jan 2027. `listing_performance_brlm.csv` now has 46 mainboard IPOs (was 42). ICS calendar now has 104 events.
+- Known gap: Apar Advertisers (BSE SME) also had an anchor portion and is not in this file yet.
+
 ## v2026.12.3 - 25 Dec 2026
 - 49 IPOs (was 48). Added Anjali LabTech (IPO allotment 23 Dec 2026; anchor book about 330 crore, Calculated as 61,22,447 anchor shares x 539).
 - Carlsberg India: allotment 22 Dec 2026 now Finalised; NSE listing open 509 on 24 Dec 2026 (Confirmed).
